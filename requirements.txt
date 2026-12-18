@@ -1,0 +1,8 @@
+# Tested on Google Colab (T4 GPU). Versions are minimums: newer releases of trl may rename arguments.
+torch>=2.1
+transformers>=4.51
+trl>=0.19
+peft>=0.14
+datasets>=3.0
+accelerate>=1.0
+jupyterlab

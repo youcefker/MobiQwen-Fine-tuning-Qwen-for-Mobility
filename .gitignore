@@ -1,0 +1,12 @@
+# Training outputs and model weights (publish adapters on the Hugging Face Hub instead)
+outputs/
+qwen-mobility*/
+*.safetensors
+*.bin
+checkpoint-*/
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
